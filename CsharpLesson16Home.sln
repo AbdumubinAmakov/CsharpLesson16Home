@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CsharpLesson16Home", "CsharpLesson16Home.csproj", "{944D38E9-FE71-1FA2-9E06-2BB373527DE7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{944D38E9-FE71-1FA2-9E06-2BB373527DE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{944D38E9-FE71-1FA2-9E06-2BB373527DE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{944D38E9-FE71-1FA2-9E06-2BB373527DE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{944D38E9-FE71-1FA2-9E06-2BB373527DE7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36FEAD12-74B5-4CDE-ACA6-6F1696F9D3B7}
+	EndGlobalSection
+EndGlobal
